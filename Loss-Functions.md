@@ -12,6 +12,8 @@ $$
 
 ### Mean Squared Error (MAE)
 
+The mean squared error (MSE) is the average of the squared differences between the predicted ($`y_{i}`$) and actual values ($`\hat_y_{i}`$):
+
 #### _Definition_
 
 $$
