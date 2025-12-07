@@ -14,7 +14,7 @@ One focus of the project was to provide a `ParamsBase` object that allows for th
 ```rust
 use ndarray::{ArrayBase, Dimension, RawData};
 
-pub struct ParamsBase<S, D , A = <S as RawData>::Elem>
+pub struct ParamsBase<S, D, A = <S as RawData>::Elem>
 where
     D: Dimension,
     S: RawData<Elem = A>,
